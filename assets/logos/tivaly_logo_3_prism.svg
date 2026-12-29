@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111119"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+    <linearGradient id="facetTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF416C"/>
+      <stop offset="100%" stop-color="#E50914"/>
+    </linearGradient>
+    <linearGradient id="facetBot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8102E"/>
+      <stop offset="100%" stop-color="#6E0714"/>
+    </linearGradient>
+    <linearGradient id="facetSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="100%" stop-color="#A80A18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg3)"/>
+
+  <!-- Outer subtle frame -->
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2"/>
+
+  <!-- Folded prism play mark -->
+  <!-- Left vertical fold -->
+  <polygon points="154,116 218,154 218,358 154,396" fill="url(#facetSide)"/>
+  <!-- Upper diagonal ribbon -->
+  <polygon points="154,116 404,256 322,256 218,196" fill="url(#facetTop)"/>
+  <!-- Lower diagonal ribbon -->
+  <polygon points="154,396 404,256 322,256 218,316" fill="url(#facetBot)"/>
+  <!-- Inner bright accent facet -->
+  <polygon points="218,196 322,256 218,316" fill="#FF3B5C" opacity="0.22"/>
+</svg>

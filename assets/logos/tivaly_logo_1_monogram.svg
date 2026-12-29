@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14141D"/>
+      <stop offset="100%" stop-color="#09090E"/>
+    </linearGradient>
+    <linearGradient id="red1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF2A4B"/>
+      <stop offset="55%" stop-color="#E50914"/>
+      <stop offset="100%" stop-color="#990612"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#E50914" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E50914" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg1)"/>
+  <circle cx="256" cy="256" r="200" fill="url(#glow1)"/>
+
+  <!-- Bold T crossbar -->
+  <rect x="116" y="128" width="280" height="68" rx="22" fill="url(#red1)"/>
+
+  <!-- T stem -->
+  <rect x="208" y="176" width="68" height="208" rx="22" fill="url(#red1)"/>
+
+  <!-- Fused Play Triangle -->
+  <path d="M256 226 L386 298 C398 305 398 322 386 329 L256 401 Z" fill="url(#red1)" opacity="0.95"/>
+  <!-- Negative-space crisp play cut -->
+  <path d="M286 276 L348 313 L286 350 Z" fill="#0D0D14"/>
+</svg>

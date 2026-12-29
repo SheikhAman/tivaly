@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151520"/>
+      <stop offset="100%" stop-color="#07070C"/>
+    </linearGradient>
+    <linearGradient id="red2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB3B5B"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg2)"/>
+  <circle cx="256" cy="276" r="190" fill="url(#glow2)"/>
+
+  <!-- Live broadcast signal arcs (top-right) -->
+  <path d="M352 128 A52 52 0 0 1 404 180" fill="none" stroke="url(#red2)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M352 96 A84 84 0 0 1 436 180" fill="none" stroke="url(#red2)" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Minimal rounded TV frame -->
+  <rect x="96" y="168" width="320" height="212" rx="44" fill="#101018" stroke="#FFFFFF" stroke-width="18"/>
+
+  <!-- Center play button -->
+  <path d="M222 224 L322 274 L222 324 Z" fill="url(#red2)" stroke="url(#red2)" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- Minimal TV stand -->
+  <rect x="196" y="402" width="120" height="16" rx="8" fill="#FFFFFF" opacity="0.85"/>
+</svg>
