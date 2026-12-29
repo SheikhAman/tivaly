@@ -47,6 +47,20 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 </div>
 
+<br />
+
+<div align="center">
+
+<picture>
+  <source srcset="screenshots/tivaly_mobile_showcase.webp" type="image/webp" />
+  <img src="screenshots/tivaly_mobile_showcase.gif" width="100%" alt="Tivaly Mobile Portrait & Landscape Showcase" />
+</picture>
+
+<br />
+<sub><b>Mobile Experience</b> — Dual portrait player views, auto-reconnect fallback controls, and landscape live playback (exact <code>1280×640</code> frame)</sub>
+
+</div>
+
 ---
 
 ## Live Demo
