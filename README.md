@@ -9,11 +9,11 @@
 A production-grade Flutter streaming experience powered by **MediaKit**, **GetX (MVC+S)**, **Hive offline caching**, and a custom **Vercel Edge HLS CORS Proxy** — engineered for instant playback, responsive theater layouts, and zero clutter.
 
 [![Live Web App](https://img.shields.io/badge/Live%20Demo-tivaly.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://tivaly.vercel.app)
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-android.apk)
+[![Download Windows ZIP](https://img.shields.io/badge/Download-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-windows-x64.zip)
+[![Latest Release](https://img.shields.io/github/v/release/SheikhAman/tivaly?style=for-the-badge&color=E50914&label=Release)](https://github.com/SheikhAman/tivaly/releases/latest)
 [![CORS Proxy](https://img.shields.io/badge/Edge%20Proxy-Live-1CE783?style=for-the-badge&logo=vercel&logoColor=black)](https://vercel-proxy-one-neon.vercel.app)
 [![Flutter](https://img.shields.io/badge/Flutter-3.41%20Stable-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-3.3%2B-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
-[![MediaKit](https://img.shields.io/badge/Player-MediaKit%20HLS-E50914?style=for-the-badge)](https://pub.dev/packages/media_kit)
-[![Platforms](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Windows%20%7C%20Web-22C55E?style=for-the-badge)](#downloads--platforms)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 [Live Demo](#-live-demo) &bull; [Key Features](#-key-features) &bull; [Downloads](#-downloads--platforms) &bull; [How It Works](#-how-it-works) &bull; [Architecture](#-architecture) &bull; [Project Structure](#-project-structure) &bull; [Tech Stack](#-tech-stack) &bull; [Play Store & Legal](#-play-store--legal-disclaimer)
@@ -60,14 +60,14 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 ## Downloads & Platforms
 
-| Platform | Target Artifact | Build Command | Stream Compatibility |
+| Platform | Direct Download | Build Command | Stream Compatibility |
 | :--- | :--- | :--- | :--- |
-| **Web** | [tivaly.vercel.app](https://tivaly.vercel.app) | `flutter build web --release --no-wasm-dry-run --dart-define=WEB_STREAM_PROXY=https://vercel-proxy-one-neon.vercel.app` | HTTPS + CORS / proxied HTTP |
-| **Windows** | `build/windows/x64/runner/Release/tivaly.exe` | `flutter build windows --release` | Full (native `libmpv`, zero CORS) |
-| **Android** | `build/app/outputs/flutter-apk/app-release.apk` | `flutter build apk --release` | Full (native `libmpv`, zero CORS) |
-| **iOS** | `build/ios/ipa/*.ipa` | `flutter build ipa --release` | Full (native `libmpv`, zero CORS) |
+| **Web (Live)** | [Open tivaly.vercel.app](https://tivaly.vercel.app) | `flutter build web --release --no-wasm-dry-run --dart-define=WEB_STREAM_PROXY=https://vercel-proxy-one-neon.vercel.app` | HTTPS + CORS / proxied HTTP |
+| **Android APK** | [Download `tivaly-android.apk`](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-android.apk) | `flutter build apk --release` | Full (native `libmpv`, zero CORS) |
+| **Windows Desktop** | [Download `tivaly-windows-x64.zip`](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-windows-x64.zip) | `flutter build windows --release` | Full (native `libmpv`, zero CORS) |
+| **iOS** | [View Releases](https://github.com/SheikhAman/tivaly/releases) | `flutter build ipa --release` | Full (native `libmpv`, zero CORS) |
 
-> **Tip for Recruiters & Evaluators:** Build artifacts (`apk`, `exe`) are generated locally and can be published under GitHub Releases. The **Web** app is deployed live at [tivaly.vercel.app](https://tivaly.vercel.app).
+> **Auto-Built via GitHub Actions:** Every version tag (`v*`) automatically compiles and attaches the Android APK and Windows ZIP to [GitHub Releases](https://github.com/SheikhAman/tivaly/releases/latest).
 
 ---
 
