@@ -60,14 +60,14 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 ## Downloads & Platforms
 
-| Platform | Direct Download | Build Command | Stream Compatibility |
+| Device | Download | How to Install | Best For |
 | :--- | :--- | :--- | :--- |
-| **Web (Live)** | [Open tivaly.vercel.app](https://tivaly.vercel.app) | `flutter build web --release --no-wasm-dry-run --dart-define=WEB_STREAM_PROXY=https://vercel-proxy-one-neon.vercel.app` | HTTPS + CORS / proxied HTTP |
-| **Android APK** | [Download `tivaly-android.apk`](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-android.apk) | `flutter build apk --release` | Full (native `libmpv`, zero CORS) |
-| **Windows Desktop** | [Download `tivaly-windows-x64.zip`](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-windows-x64.zip) | `flutter build windows --release` | Full (native `libmpv`, zero CORS) |
-| **iOS** | [View Releases](https://github.com/SheikhAman/tivaly/releases) | `flutter build ipa --release` | Full (native `libmpv`, zero CORS) |
+| **Web (Any Device)** | [![Open Web App](https://img.shields.io/badge/Open-tivaly.vercel.app-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://tivaly.vercel.app) | **No install** — just open in Chrome/Edge/Safari | Instant streaming on any device |
+| **Android Mobile / Tablet** | [![Download Android APK](https://img.shields.io/badge/Android-tivaly--android.apk-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-android.apk) | Download `.apk` → tap to install (enable "Install unknown apps" if asked) | **Best mobile experience** (zero CORS, all channels) |
+| **Windows Desktop (PC / Laptop)** | [![Download Windows ZIP](https://img.shields.io/badge/Windows%2010%2F11-tivaly--windows--x64.zip-0078D6?style=flat-square&logo=windows&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-windows-x64.zip) | Download `.zip` → **Extract All** → double-click **`tivaly.exe`** | **Best desktop experience** (zero CORS, Theater Mode) |
+| **iOS (iPhone / iPad)** | [View Releases](https://github.com/SheikhAman/tivaly/releases) | Build locally via `flutter build ipa --release` | Native iOS playback |
 
-> **Auto-Built via GitHub Actions:** Every version tag (`v*`) automatically compiles and attaches the Android APK and Windows ZIP to [GitHub Releases](https://github.com/SheikhAman/tivaly/releases/latest).
+> **Auto-Built via GitHub Actions:** Every version tag (`v*`) automatically compiles and attaches `tivaly-android.apk` (Mobile) and `tivaly-windows-x64.zip` (Desktop) to [GitHub Releases](https://github.com/SheikhAman/tivaly/releases/latest).
 
 ---
 
