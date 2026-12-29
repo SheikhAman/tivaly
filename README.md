@@ -11,12 +11,12 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 [![Live Web App](https://img.shields.io/badge/Live%20Demo-tivaly.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://tivaly.vercel.app)
 [![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-android.apk)
 [![Download Windows ZIP](https://img.shields.io/badge/Download-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SheikhAman/tivaly/releases/latest/download/tivaly-windows-x64.zip)
-[![Latest Release](https://img.shields.io/github/v/release/SheikhAman/tivaly?style=for-the-badge&color=E50914&label=Release)](https://github.com/SheikhAman/tivaly/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/SheikhAman/tivaly?style=for-the-badge&color=E50914&label=Release&cacheSeconds=60)](https://github.com/SheikhAman/tivaly/releases/latest)
 [![CORS Proxy](https://img.shields.io/badge/Edge%20Proxy-Live-1CE783?style=for-the-badge&logo=vercel&logoColor=black)](https://vercel-proxy-one-neon.vercel.app)
 [![Flutter](https://img.shields.io/badge/Flutter-3.41%20Stable-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-[Live Demo](#-live-demo) &bull; [Key Features](#-key-features) &bull; [Downloads](#-downloads--platforms) &bull; [How It Works](#-how-it-works) &bull; [Architecture](#-architecture) &bull; [Project Structure](#-project-structure) &bull; [Tech Stack](#-tech-stack) &bull; [Play Store & Legal](#-play-store--legal-disclaimer)
+[Live Demo](#live-demo) &bull; [Key Features](#key-features) &bull; [Downloads](#downloads--platforms) &bull; [How It Works](#how-it-works) &bull; [Architecture](#architecture) &bull; [Project Structure](#project-structure) &bull; [Tech Stack](#tech-stack) &bull; [Play Store & Legal](#play-store--legal-disclaimer)
 
 </div>
 
