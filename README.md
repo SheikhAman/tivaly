@@ -22,6 +22,33 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 ---
 
+## Live Preview
+
+<div align="center">
+
+<picture>
+  <source srcset="screenshots/tivaly_showcase.webp" type="image/webp" />
+  <img src="screenshots/tivaly_showcase.gif" width="90%" alt="Tivaly Cross-Platform Showcase" />
+</picture>
+
+<br />
+<sub><b>Animated Showcase</b> — Brand Hero &bull; Real Web Live Player &bull; Architecture Highlights &bull; Multi-Platform Downloads</sub>
+
+</div>
+
+<br />
+
+<div align="center">
+
+<img src="screenshots/tivaly_player_web.jpg" width="85%" alt="Tivaly Live Web Player with Up Next Sidebar" />
+
+<br />
+<sub><b>Live Web Player</b> — Clean <code>/player</code> URL, direct-first HTTPS playback with automatic Vercel Edge CORS fallback, and collapsible Theater Mode (<code>T</code> / <code>F</code>)</sub>
+
+</div>
+
+---
+
 ## Live Demo
 
 | Surface | URL | Notes |
@@ -229,19 +256,6 @@ Then build Web pointing to your proxy:
 ```bash
 flutter build web --release --no-wasm-dry-run --dart-define=WEB_STREAM_PROXY=https://<your-proxy>.vercel.app
 ```
-
----
-
-## Demo GIFs & Screenshots
-
-To showcase fresh Tivaly screen recordings on GitHub, drop recorded `.gif` / `.webp` demos into `screenshots/` using the slots below:
-
-| Flow | Preview Slot | Highlights |
-| :--- | :--- | :--- |
-| **Home & Hero Carousel** | `screenshots/tivaly_home.gif` | Auto-sliding HeroBanner, SVG flags, compact Continue Watching & Categories |
-| **Web Theater Mode** | `screenshots/tivaly_web_player.gif` | Clean `/player` URL, direct-first + proxy fallback, `T`/`F` sidebar toggle |
-| **Mobile Fullscreen** | `screenshots/tivaly_mobile_player.gif` | Portrait strip → immersive landscape fullscreen, Quick Zap auto-close |
-| **Custom Playlist CRUD** | `screenshots/tivaly_playlists.gif` | Inline validation, Hive persistence, Edit & Delete in Settings |
 
 ---
 
