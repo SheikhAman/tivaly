@@ -28,7 +28,7 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 <picture>
   <source srcset="screenshots/tivaly_showcase.webp" type="image/webp" />
-  <img src="screenshots/tivaly_showcase.gif" width="90%" alt="Tivaly Cross-Platform Showcase" />
+  <img src="screenshots/tivaly_showcase.gif" width="100%" alt="Tivaly Cross-Platform Showcase" />
 </picture>
 
 <br />
@@ -40,7 +40,7 @@ A production-grade Flutter streaming experience powered by **MediaKit**, **GetX 
 
 <div align="center">
 
-<img src="screenshots/tivaly_player_web.jpg" width="85%" alt="Tivaly Live Web Player with Up Next Sidebar" />
+<img src="screenshots/tivaly_player_web.jpg" width="100%" alt="Tivaly Live Web Player with Up Next Sidebar" />
 
 <br />
 <sub><b>Live Web Player</b> — Clean <code>/player</code> URL, direct-first HTTPS playback with automatic Vercel Edge CORS fallback, and collapsible Theater Mode (<code>T</code> / <code>F</code>)</sub>
