@@ -1,0 +1,14 @@
+Tivaly is a fast, modern, open-source HLS/M3U8 live TV and IPTV media player built with Flutter and MediaKit.
+
+Features:
+* Hardware-accelerated HLS/M3U8 playback powered by MediaKit (libmpv).
+* Responsive layouts: mobile portrait strip, immersive fullscreen landscape, and desktop Theater Mode.
+* Offline playlist caching with Hive for instant startup.
+* Add, edit, and delete your own custom M3U playlist links with inline validation.
+* Lazy dead-link cooldown so unavailable streams stay out of your way.
+* Quick channel zapper (auto-closes on select), swipe brightness/volume gestures, and stream info inspector.
+* Clean Midnight Royal UI with SVG country flags and branded loading shimmer.
+* Zero ads, zero trackers, and 100% open source under the MIT License.
+
+Disclaimer:
+Tivaly is a media player application. It does not host, store, or broadcast any copyrighted video content. Users are responsible for the playlists they add.

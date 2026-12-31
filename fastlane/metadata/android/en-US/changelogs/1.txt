@@ -1,0 +1,7 @@
+Initial public release of Tivaly:
+- Cross-platform HLS/M3U8 playback powered by MediaKit (libmpv)
+- Responsive portrait, immersive landscape, and desktop Theater Mode
+- Offline playlist caching with Hive and 20-item silent pagination
+- Custom M3U playlist Add, Edit & Delete with inline validation
+- Dead-link cooldown cache and auto-reconnect watchdog
+- Crisp SVG country flags and modern loading animations

@@ -1,0 +1,32 @@
+Categories:
+  - Multimedia
+  - Internet
+License: MIT
+AuthorName: Sheikh Aman
+SourceCode: https://github.com/SheikhAman/tivaly
+IssueTracker: https://github.com/SheikhAman/tivaly/issues
+Changelog: https://github.com/SheikhAman/tivaly/releases
+
+AutoName: Tivaly
+
+RepoType: git
+Repo: https://github.com/SheikhAman/tivaly.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.3
+    output: build/app/outputs/flutter-apk/app-release.apk
+    srclibs:
+      - flutter@3.41.9
+    prebuild:
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get
+    build:
+      - $$flutter$$/bin/flutter build apk --release --no-pub
+    ndk: r26d
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
